@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RBK_corrected/RBK_corrected.vcxproj" Id="32400672-e450-4817-adc6-07ea5deafa91" />
+</Solution>
